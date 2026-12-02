@@ -1,0 +1,5 @@
+Object--> collection of proporties or mathod
+object represent real world object. as- phone , mick, car etc.
+callback finction --> is also a function a( jb aap kisi function ko as a argument pass krte ho )
+spred operator--> unboxing(syntex--(...))
+rest operator--> packing(syntex--(...))
